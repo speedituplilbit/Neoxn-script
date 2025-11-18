@@ -2,8 +2,8 @@ import requests
 from pytube import YouTube
 
 
-channel_id = "UCsz96XQ4oemJBmQbENowzcQ"
-api_key = "AIzaSyDlliemhoaWwmpMqrN0XH7RsVI_0IBrGjU"
+channel_id = "UCsz96XQ4oemJBmzcQ"
+api_key = "AIzaSyDlliemhoaWwmpM"
 
 # Use the YouTube Data API to get a list of videos from the channel
 url = f"https://www.googleapis.com/youtube/v3/search?key={api_key}&channelId={channel_id}&part=snippet,id&order=date&maxResults=20"
@@ -19,3 +19,4 @@ for video in data["items"]:
     print(f"Downloading {video.title}")
     video.download()
     print(f"{video.title} has been downloaded!")
+
